@@ -15,3 +15,31 @@ function toggleDropdown(id) {
         }
     });
 }
+
+// GESTION DU MENU MOBILE
+document.addEventListener('DOMContentLoaded', () => {
+    const burgerBtn = document.getElementById('burgerBtn');
+    const navMenu = document.getElementById('navMenu');
+    const dropdownButtons = document.querySelectorAll('.nav-dropbtn');
+
+    if (burgerBtn && navMenu) {
+        burgerBtn.addEventListener('click', () => {
+            const isOpen = navMenu.classList.toggle('open');
+            burgerBtn.classList.toggle('open', isOpen);
+            burgerBtn.setAttribute('aria-expanded', isOpen);
+        });
+    }
+
+    // Ouvrir/fermer les sous-menus mobile
+    dropdownButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            if (window.innerWidth <= 768) {
+                e.preventDefault();
+                const parentDropdown = btn.closest('.nav-dropdown');
+                if (parentDropdown) {
+                    parentDropdown.classList.toggle('open');
+                }
+            }
+        });
+    });
+});
