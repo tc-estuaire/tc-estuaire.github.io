@@ -514,28 +514,33 @@ footer {
 
 /* --- BOUTON BURGER (MASQUÉ SUR ORDINATEUR) --- */
 .burger-btn {
-    display: none;
+display: none;
     flex-direction: column;
-    justify-content: space-between;
-    width: 30px;
-    height: 22px;
-    background: transparent;
-    border: none;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
     cursor: pointer;
     padding: 0;
 }
 
 .burger-btn span {
     display: block;
-    width: 100%;
+    width: 22px;
     height: 3px;
-    background-color: var(--text-color);
-    border-radius: 3px;
+    flex-shrink: 0;
+    background-color: #212529;
+    border-radius: 2px;
     transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
 .burger-btn.open span:nth-child(1) {
-    transform: translateY(9.5px) rotate(45deg);
+    transform: translateY(8px) rotate(45deg);
 }
 
 .burger-btn.open span:nth-child(2) {
@@ -543,7 +548,7 @@ footer {
 }
 
 .burger-btn.open span:nth-child(3) {
-    transform: translateY(-9.5px) rotate(-45deg);
+    transform: translateY(-8px) rotate(-45deg);
 }
 
 /* Sur ordinateur, les liens restent alignés horizontalement */
@@ -558,9 +563,11 @@ footer {
 /* --- RESPONSIVE MOBILE --- */
 @media (max-width: 768px) {
     .nav-container {
+        display: flex;
         justify-content: flex-end;
+        align-items: center;
         flex-wrap: wrap;
-        padding: 10px 20px;
+        padding: 8px 16px;
         position: relative;
     }
 
@@ -572,8 +579,9 @@ footer {
         display: none;
         flex-direction: column;
         align-items: stretch;
+        width: 100%;
         gap: 0;
-        margin-top: 10px;
+        margin-top: 8px;
         border-top: 1px solid #e9ecef;
     }
 
