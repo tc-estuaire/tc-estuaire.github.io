@@ -515,11 +515,61 @@ footer {
 /* --- RESPONSIVE MOBILE --- */
 @media (max-width: 768px) {
     .nav-container {
-        justify-content: center;
+        justify-content: flex-end;
+        padding: 10px 20px;
+        position: relative;
     }
-    .nav-link, .nav-dropbtn {
-        padding: 8px 10px;
-        font-size: 1rem;
+
+    .burger-btn {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin-top: 10px;
+        border-top: 1px solid #e9ecef;
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .nav-link,
+    .nav-dropbtn {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 12px 14px;
+        font-size: 0.9rem;
+        border-bottom: 1px solid #f1f3f5;
+    }
+
+    .nav-dropdown {
+        display: block;
+        width: 100%;
+    }
+
+    /* Sur téléphone, pas d'ouverture au survol : on utilise le clic (.open) */
+    .nav-dropdown:hover .nav-dropdown-content {
+        display: none;
+    }
+
+    .nav-dropdown-content {
+        position: static;
+        box-shadow: none;
+        background-color: #f8f9fa;
+        border-radius: 0;
+    }
+
+    .nav-dropdown.open .nav-dropdown-content {
+        display: block;
+    }
+
+    .nav-dropdown-content a {
+        padding-left: 28px;
     }
 }
 
