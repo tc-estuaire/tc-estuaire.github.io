@@ -20,17 +20,25 @@
         </div>
 
         <!-- Barre de navigation -->
-        <nav class="main-nav">
+		<nav class="main-nav">
             <div class="container nav-container">
-                <a href="index.html" class="nav-link">ACCUEIL</a>
+                <!-- Bouton burger (visible uniquement sur téléphone) -->
+                <button type="button" class="burger-btn" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+				
+		<!-- Liste des liens et menus déroulants -->
+        <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">ACCUEIL</a>
                 
                 <!-- Menu Déroulant STRAN -->
                 <div class="nav-dropdown">
                     <button class="nav-dropbtn active">SAINT-NAZAIRE &#9662;</button>
                     <div class="nav-dropdown-content">
                         <a href="lignes-saint-nazaire.html">Chronologie des lignes nazairiennes</a>
-                        <a href="stran-date.html">La STRAN en date</a>
-                    <div class="nav-dropdown-content">     
+                        <a href="stran-date.html">La STRAN en date</a>  
                     </div>
                 </div>
                 
@@ -106,13 +114,6 @@
     </footer>
 
     <!-- Script de gestion des menus déroulants de lignes -->
-    <script>
-        function toggleDropdown(id) {
-            var content = document.getElementById(id);
-            if (content) {
-                content.classList.toggle("show");
-            }
-        }
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
