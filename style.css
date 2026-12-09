@@ -453,8 +453,8 @@ main {
 
 /* LIGNES LILA PRESQUILE LOCAL CI-DESSOUS VERIFICATION FAITE*/ 
 #lila-presquile-locale .ligne-10-lilapresquile { background-color: #F59C28; }
-#lila-presquile-locale .ligne-20.est-lilapresquile { background-color: #009989; }
-#lila-presquile-locale .ligne-20.ouest-lilapresquile { background-color: #85BE4C; }
+#lila-presquile-locale .ligne-20-est-lilapresquile { background-color: #009989; }
+#lila-presquile-locale .ligne-20-ouest-lilapresquile { background-color: #85BE4C; }
 #lila-presquile-locale .ligne-30-lilapresquile { background-color: #18b196; }
 
 /* LIGNES LILA PRESQUILE LOCAL CI-DESSOUS VERIFICATION FAITE*/ 
