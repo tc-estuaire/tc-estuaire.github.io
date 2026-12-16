@@ -515,21 +515,29 @@ footer {
 /* --- BOUTON BURGER (MASQUÉ SUR ORDINATEUR) --- */
 .burger-btn {
     display: none;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
-    gap: 5px;
-    width: 42px;
+    justify-content: center;
+    gap: 8px;
     height: 42px;
+    padding: 0 12px;
     flex-shrink: 0;
     background-color: #f8f9fa;
     border: 1px solid #dee2e6;
     border-radius: 6px;
     cursor: pointer;
-    padding: 0;
 }
 
-.burger-btn span {
+.burger-lines {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 22px;
+    flex-shrink: 0;
+}
+
+.burger-lines span {
     display: block;
     width: 22px;
     height: 3px;
@@ -539,15 +547,24 @@ footer {
     transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
-.burger-btn.open span:nth-child(1) {
+.burger-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #212529;
+    line-height: 1;
+}
+
+.burger-btn.open .burger-lines span:nth-child(1) {
     transform: translateY(8px) rotate(45deg);
 }
 
-.burger-btn.open span:nth-child(2) {
+.burger-btn.open .burger-lines span:nth-child(2) {
     opacity: 0;
 }
 
-.burger-btn.open span:nth-child(3) {
+.burger-btn.open .burger-lines span:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
 }
 
@@ -573,6 +590,8 @@ footer {
 
     .burger-btn {
         display: flex;
+        align-items: center;
+        gap: 8px;
     }
 
     .nav-menu {
