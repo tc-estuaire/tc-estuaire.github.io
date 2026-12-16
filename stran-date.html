@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La STRAN en dates | TC ESTUAIRE</title>
+    <!-- Lien vers fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Police Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- En-tête / Header -->
+    <header class="hero hero-sn">
+        <div class="container">
+            <h1>La STRAN en dates</h1>
+			<p>Plus de 40 ans d'histoires sur l'agglomération</p>
+        </div>
+
+        <!-- Barre de navigation -->
+        <nav class="main-nav">
+            <div class="container nav-container">
+                <!-- Bouton burger (visible uniquement sur téléphone) -->
+                <button type="button" class="burger-btn" id="burgerBtn" aria-label="ouvrir menu" aria-expanded="false">
+                    <span class="burger-lines" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                    <span class="burger-label">MENU</span>
+                </button>
+				
+		<!-- Liste des liens et menus déroulants -->
+        <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">ACCUEIL</a>
+                
+                <!-- Menu Déroulant STRAN -->
+                <div class="nav-dropdown">
+                    <button class="nav-dropbtn active">SAINT-NAZAIRE &#9662;</button>
+                    <div class="nav-dropdown-content">
+                        <a href="lignes-saint-nazaire.html">Chronologie des lignes nazairiennes</a>
+                        <a href="stran-date.html">La STRAN en date</a>  
+                    </div>
+                </div>
+                
+                <!-- Menu déroulant TAN -->
+                <div class="nav-dropdown">
+                    <button class="nav-dropbtn">NANTES &#9662;</button>
+                    <div class="nav-dropdown-content">
+                     <a href="https://onedrive.live.com/edit?cid=3cd1e6f98b3d7b97&id=3CD1E6F98B3D7B97!s9024bcd2be8f4faa89a424e394fdf090&resi
+						d=3CD1E6F98B3D7B97!s9024bcd2be8f4faa89a424e394fdf090&ithint=file%2Cxlsx&embed=1&em=2&wdHideGridlines=True&wdInConfigura
+						tor=True%2CTrue&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3gvYy8zY2QxZTZmOThiM2Q3Yjk3L0lRVFN2Q1NRajc2cVQ0bWtKT09VX
+						2ZDUUFXMGx2bVJYR2I4T1VXVU9BM0Y4alVrP2VtPTImd2RIaWRlR3JpZGxpbmVzPVRydWUmd2RJbkNvbmZpZ3VyYXRvcj1UcnVlJndkSW5Db25maWd1cmF0b3I9VHJ1ZQ&wdo=2" target="_blank" rel="noopener">Tableau état parc tramway SEMITAN</a>
+                    </div>
+                </div>
+
+                <!-- Menu déroulant -->
+                <div class="nav-dropdown">
+                    <button class="nav-dropbtn">Autres réseaux &#9662;</button>
+                    <div class="nav-dropdown-content">
+                        <a href="lignes-presquile.html">Chronologie des lignes de la Presqu'île</a>
+                    </div>
+                </div>
+
+                <a href="liens-externes.html" class="nav-link">LIENS EXTERNES</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenu Principal -->
+    <main class="container">
+    <section class="intro-card">
+        <div class="frise-header">
+            <div>
+                <h2>La STRAN en dates (1923 – 2026)</h2>
+                <p>Info : faites défiler horizontalement ou utilisez les boutons ci-dessous pour parcourir les époques :)</p>
+            </div>
+            <div class="frise-controls">
+                <button type="button" class="scroll-btn" id="scrollLeft" aria-label="Défiler vers le passé">◀ PLUS ANCIEN</button>
+                <button type="button" class="scroll-btn" id="scrollRight" aria-label="Défiler vers le présent">PLUS RECENT ▶</button>
+            </div>
+        </div>
+
+        <!-- Conteneur défilable horizontalement -->
+        <div class="timeline-scroll-wrapper" id="timelineWrapper">
+            <div class="horizontal-timeline">
+
+                <!-- 1 : LES DÉBUTS (1923 - 1978) -->
+                <div class="era-block era-pionniers">
+                    <div class="era-bar">
+                        <span class="era-title">LES DÉBUTS</span>
+                        <span class="era-years">1923 – 1978</span>
+                    </div>
+                    <div class="era-events">
+                        <div class="event-pin top" style="left: 10%;">
+                            <div class="event-card">
+                                <strong>1923</strong>
+                                <p>Premier essai de transport en commun entre Saint-Nazaire et le Pont de Méan.</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 42%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>1930</strong>
+                                <p>Inauguration du service de transport en commun de Saint-Nazaire.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 74%;">
+                            <div class="event-card">
+                                <strong>1931</strong>
+                                <p>Mise en place de nouveaux véhicules par la municipalité pour les jours de marché (Moulin du Pé, l'Immaculée, Cardurand et Plaisance).</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 : STRUCTURATION ET SIRNA (1979 - 1983) -->
+                <div class="era-block era-sirna">
+                    <div class="era-bar">
+                        <span class="era-title">STRUCTURATION ET SIRNA</span>
+                        <span class="era-years">1979 – 1983</span>
+                    </div>
+                    <div class="era-events">
+                        <div class="event-pin bottom" style="left: 22%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>2 mai 1979</strong>
+                                <p>Lancement du service de transport nazairien (TTO et Groupe Drouin).</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 68%;">
+                            <div class="event-card">
+                                <strong>1983</strong>
+                                <p>Lancement et démarrage du SIRNA, réorganisation du réseau de transports.</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 : NAISSANCE DE LA STRAN ET DU TY'BUS (1984 - 2011) -->
+                <div class="era-block era-stran">
+                    <div class="era-bar">
+                        <span class="era-title">NAISSANCE DE LA STRAN ET DU TY'BUS</span>
+                        <span class="era-years">1984 – 2011</span>
+                    </div>
+                    <div class="era-events">
+                        <div class="event-pin bottom" style="left: 5%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>1er janvier 1984</strong>
+                                <p>La SAEM (Société Anonyme d'Economie Mixte) fait son apparition.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 18%;">
+                            <div class="event-card">
+                                <strong>1er septembre 1984</strong>
+                                <p>La STRAN s'installe avenue de la République avec une nouvelle boutique et dévoile une charte graphique colorée pour ses fiches horaires.</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 33%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>1991</strong>
+                                <p>Création des TY'BUS, la première apparition de lignes régulières périurbaines pour desservir les communes du SIERNA, ancêtre de la CARENE.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 48%;">
+                            <div class="event-card">
+                                <strong>15 août 2000</strong>
+                                <p>Apparition des abonnements "Matelot - Skipper - Croisière - Pass bus - Multipass".</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 52%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>2003</strong>
+                                <p>Création du service de transport TPMR.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 71%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>Janvier 2004</strong>
+                                <p>Anniversaire : les 20 ans de la STRAN</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 76%;">
+                            <div class="event-card">
+                                <strong>Septembre 2004</strong>
+                                <p>Titres combinés « Tonic's Skipper » et « Tonic Multipass » au tarif unique (STRAN & ATLANTIC') du Croisic à Saint-Brevin.</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 90%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>1er janvier 2006</strong>
+                                <p>Les premiers salariés de la STRVN (filiale des TY'BUS) sont mutés à la STRAN.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 : L'ÈRE HÉLYCE ET SANS CONTACT (2012 - 2023) -->
+                <div class="era-block era-helyce">
+                    <div class="era-bar">
+                        <span class="era-title">L'ÈRE HÉLYCE ET SANS CONTACT</span>
+                        <span class="era-years">2012 – 2023</span>
+                    </div>
+                    <div class="era-events">
+                        <div class="event-pin top" style="left: 10%;">
+                            <div class="event-card">
+                                <strong>2012</strong>
+                                <p>Nouveau réseau STRAN : 1re ligne BHNS HélYce à 2 branches (Montoir - Trignac), lignes urbaines U1-U4, lignes périurbaines TY'BUS T1-T5, services complémentaires : C1, S/D, TY'BUS TAXI, Liberty'Bus, Noctambus.</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 34%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>2014</strong>
+                                <p>Le service TPMR (Transport de Personnes à Mobilité Réduite) devient Liberty'Bus.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 52%;">
+                            <div class="event-card">
+                                <strong>Janvier 2014</strong>
+                                <p>Anniversaire : les 30 ans de la STRAN</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 60%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>2018</strong>
+                                <p>Ouverture d'une nouvelle ligne complémentaire, la C2 et fermeture de la ligne T2.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 70%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>27 août 2018</strong>
+                                <p>Nouvelle billettique : la STRAN passe en mode sans contact avec la carte HYCEO.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 88%;">
+                            <div class="event-card">
+                                <strong>Juin 2019</strong>
+                                <p>Arrivée des midibus Heuliez GX 137 pour renforcer l'offre de fréquentation de la ligne T3.</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5 : YCEO ET TRANSITION ÉLECTRIQUE (2024 - 2026) -->
+                <div class="era-block era-yceo">
+                    <div class="era-bar">
+                        <span class="era-title">YCEO ET TRANSITION ÉLECTRIQUE</span>
+                        <span class="era-years">2024 – 2026</span>
+                    </div>
+                    <div class="era-events">
+                        <div class="event-pin bottom" style="left: 8%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>Janvier 2024</strong>
+                                <p>Anniversaire : les 40 ans de la STRAN</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 25%;">
+                            <div class="event-card">
+                                <strong>30 janvier 2024</strong>
+                                <p>Lancement de la nouvelle marque commerciale YCEO, regroupement des services Vélycéo, Ypark et bus STRAN.</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 44%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>Juillet 2025</strong>
+                                <p>Arrivée du tout premier bus électrique Heuliez GX 437 Linium, de nombreux essais sont effectués avant le nouveau réseau.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 62%;">
+                            <div class="event-card">
+                                <strong>24 janvier 2026</strong>
+                                <p>Refonte du réseau : ouverture des 3 lignes BHNS et des 10 lignes standards.</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+
+                        <div class="event-pin bottom" style="left: 78%;">
+                            <span class="pin-stem"></span>
+                            <div class="event-card">
+                                <strong>24 janvier 2026</strong>
+                                <p>Abonnement 4-17 : fin de restriction, accès autorisé à la ligne 8 en semaine.</p>
+                            </div>
+                        </div>
+
+                        <div class="event-pin top" style="left: 93%;">
+                            <div class="event-card">
+                                <strong>16 octobre 2026</strong>
+                                <p>Ouverture du nouveau CETEX électrique de la STRAN côté Nord (capacité de 63 bus de 18 m).</p>
+                            </div>
+                            <span class="pin-stem"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+    
+    <!-- Pied de page Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 TC ESTUAIRE - Tous droits réservés V2.5</p>
+            <div class="footer-links">
+                <a href="mentions-legales.html">Mentions légales</a> |
+                <a href="https://www.instagram.com/tc.estuaire/" target="_blank" rel="noopener">TC ESTUAIRE sur Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de gestion des menus déroulants de lignes -->
+    <script src="script.js"></script>
+</body>
+</html>
